@@ -1,0 +1,27 @@
++---------------------+
+|   Streamlit UI      |
+|---------------------|
+| Employee Dashboard  |
+| Manager Dashboard   |
+| Leave Statistics    |
++----------+----------+
+           |
+           | REST API
+           v
++---------------------+
+|      FastAPI        |
+|---------------------|
+| Apply Leave         |
+| Approve Leave       |
+| Reject Leave        |
+| View History        |
+| Employee Details    |
++----------+----------+
+           |
+           v
++---------------------+
+|      SQLite DB      |
+|---------------------|
+| Employees           |
+| Leave Requests      |
++---------------------+
